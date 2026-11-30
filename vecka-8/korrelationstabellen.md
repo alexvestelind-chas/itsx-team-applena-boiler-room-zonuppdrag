@@ -1,3 +1,6 @@
+tid: UTC
+fångst: elev-45
+
 | Steg | Nätverksbevis | Loggbevis | Larmade en detektion? | Lucka |
 |---|---|---|---|---|
 | 1. Central loggning | var 5e sekund så skickas det ett paket till loggservern på fel port (1514) som får en RST tillbaka | finns ej centralt | nej | ja |
