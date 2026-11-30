@@ -7,9 +7,8 @@
 | 5. Exfiltreringen (T1048) | paket 700-732 ~11:18:48 till 11:18:54 | finns ej centralt | nej | ja |
 
 sökningarna
-predecoder.timestamp >= "2026-11-18T11:15:00Z" and predecoder.timestamp <= "2026-11-18T11:20:00Z" and location: *elev-45*
-och location: *scenario* and not full_log: *sshd*
-gav bara 1 loggpost i wazuh (den lyckade ssh-inloggningen).
+predecoder.timestamp >= "2026-11-18T11:15:00Z" and predecoder.timestamp <= "2026-11-18T11:20:00Z" and location: *elev-45* gav bara 1 loggpost i wazuh (den lyckade ssh-inloggningen).
+Kunde inte hitta andra loggposter även när jag testade filtrera på location: *scenario* and not full_log: *sshd*.
 Den lyckade inloggningen ligger i wazuh-alerts-* också med rule.id: 5715
 
 Loggstrategin som borde ändras är svår att veta eftersom loggarna inte kommer fram alls. Det första som borde ändras är att loggarna ska skicka till loggservern på rätt port, sen skulle man kolla på vad det är för loggar som skickas.
