@@ -14,4 +14,5 @@ predecoder.timestamp >= "2026-11-18T11:15:00Z" and predecoder.timestamp <= "2026
 Kunde inte hitta andra loggposter även när jag testade filtrera på location: *scenario* and not full_log: *sshd*.
 Den lyckade inloggningen ligger i wazuh-alerts-* också med rule.id: 5715
 
-Loggstrategin som borde ändras är svår att veta eftersom loggarna inte kommer fram alls. Det första som borde ändras är att loggarna ska skicka till loggservern på rätt port, sen skulle man kolla på vad det är för loggar som skickas.
+Hypotes:
+Loggarna skickas till fel port på loggservern och kommer därför inte fram, vilket gör det svårt att veta hur loggstrategin ska ändras eftersom vi inte vet hur loggarna som tänkt skickas ser ut.
