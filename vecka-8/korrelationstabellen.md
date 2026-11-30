@@ -3,7 +3,7 @@
 | 1. Central loggning | var 5e sekund så skickas det ett paket till loggservern på fel port (1514) som får en RST tillbaka | finns ej centralt | nej | ja |
 | 2. Skanning (T1046) | paket 89-533 ~11:18:19 till 11:18:31  | finns ej centralt | nej | ja |
 | 3. Bruteforce (T1110) | paket 537-688 ~11:18:34 till 11:18:38 | finns ej centralt | nej | ja |
-| 4. Lyckad inloggning (T1078) | paket 689-736 | 2026-11-18T11:18:41.891176+00:00 elev-45 sshd[11358]: Accepted password for student from 172.20.1.109 port 56200 ssh2 nonce=9b4dfa3a` | nej | nej |
+| 4. Lyckad inloggning (T1078) | paket 689-736 | 2026-11-18T11:18:41.891176+00:00 elev-45 sshd[11358]: Accepted password for student from 172.20.1.109 port 56200 ssh2 nonce=9b4dfa3a` | ja | nej |
 | 5. Exfiltreringen (T1048) | paket 700-732 ~11:18:48 till 11:18:54 | finns ej centralt | nej | ja |
 
 sökningarna
