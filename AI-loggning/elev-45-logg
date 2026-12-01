@@ -37,3 +37,17 @@ Anpassa svårighetsgraden efter mina svar.
 Var varm, tålmodig och uppmuntrande, men prata inte ned till mig.
 
 Viktigt: Jag vill förstå varför något fungerar, inte bara hur jag gör det.
+
+
+exempel på fel:
+Uppgift: Skilja en portskanning från en trasig applikation utifrån ZON-IN-DROP-rader i loggen från min nft-brandvägg.
+
+Vad AI:n påstod: AI:n sa att källporten (SPT) inte kan skilja dem åt, eftersom varje ny anslutning får en ny tillfällig källport, både från en skanner och från en applikation.
+
+Vad som var fel: Påståendet var för kategoriskt. Råa SYN-skanningar (till exempel nmap -sS) bygger paketen själva och använder ofta samma källport för alla prober. Connect-skanningar (nmap -sT) låter operativsystemet göra anslutningarna, och då får varje anslutning en ny källport. En skanner kan dessutom välja källport själv.
+
+Hur jag märkte det: Jag ifrågasatte det och frågade om en skanning inte har samma källport, och om den kanske inte behöver ha det. Jag utgick från: en paketfångst där portscanningen gick från samma källport i samtliga paket.
+
+Vad jag gjorde: AI:n höll med och rättade sig. Jag behandlar nu samma källport mot många olika målportar som ett starkt tecken på en rå SYN-skanning, men inte som ett bevis, eftersom den ofta saknas och kan förfalskas. Det som håller är samma SRC mot många olika DPT under kort tid.
+
+Lärdom: En AI kan gå från "ofta" till "alltid". Jag kollar om ett påstående gäller för alla varianter, här olika skanningstyper, innan jag bygger en detektion på det.
