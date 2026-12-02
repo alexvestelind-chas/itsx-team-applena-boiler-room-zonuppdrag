@@ -1,0 +1,5 @@
+id,kalla,destination,port,protokoll,riktning,forvantat,faktiskt
+T1,elev-39,10.40.8.2,443,tcp,ut,tyst,
+T2,elev-39,10.40.8.81,5432,tcp,ut,oppen,
+T3,elev-39,10.40.8.81,443,tcp,ut,tyst,
+T4,elev-39,172.20.1.58,6514,tcp,ut,oppen,
