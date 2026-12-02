@@ -1,0 +1,7 @@
+id,kalla,destination,port,protokoll,riktning,forvantat,faktiskt
+T1,elev-45,10.40.8.2,443,tcp,ut,tyst,
+T2,elev-45,10.40.8.65,5432,tcp,ut,tyst,
+T3,elev-45,google.com,443,tcp,ut,tyst,
+T4,elev-45,185.12.64.1,53,tcp,ut,oppen,
+T5,elev-45,185.12.64.2,53,tcp,ut,oppen,
+T6,elev-45,172.20.1.58,6514,tcp,ut,oppen,
