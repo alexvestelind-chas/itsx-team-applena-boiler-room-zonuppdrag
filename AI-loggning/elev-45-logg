@@ -1,3 +1,22 @@
+AI-logg, Claude (lärarroll), studiesamtal inför muntlig validering
+
+Tid: Datum 2026-12-03.
+
+Vad vi kom fram till:
+Min databasserver (egen miljö)
+
+D7 (tcp 80/443 utan daddr) är den bredaste regeln, och en angripare kan skicka ut data via den i krypterad form. Bästa lösningen är en intern paketspegel eller proxy i en annan zon. Tills vidare är raden bortkommenterad och öppnas bara vid uppdatering.
+Root kan ändra nft-reglerna. Det går inte att förhindra, men det kan synas: FIM på nftables.conf, auditd på körningar av nft, och loggar som lämnar maskinen löpande via D5.
+httpd på port 80 stängdes. nft droppade redan trafiken (ingen regel tillåter port 80 inåt), men tjänsten var onödig attackyta. Bevis: ss -tulnp före och efter, och rpm och systemctl visade att inget beror på den (mod_http2 är bara en modul).
+Molnbrandväggens F3 (port 80 från internet) behövs inte för en databas så jag tog bort den.
+
+Där AI:n hade fel
+
+Godkände ^port 80 utan att ta upp indenterade rader.
+Påstod att en skanning alltid byter källport.
+
+---------------------------------------------------------------------------
+
 AI användning för Alex Vestelind
 
 Jag använder AI som ett verktyg när jag har frågor om kursmaterialet. 
