@@ -1,0 +1,24 @@
+# AI-logg – elev 07
+
+## Hur jag använde AI
+Jag använde ChatGPT som stöd när jag arbetade med brandväggar, Linux-kommandon och felsökning. Jag bad AI förklara saker med enklare ord och hjälpa mig förstå felmeddelanden.
+
+## Det jag gjorde själv
+Jag skrev och testade mina brandväggsregler på min server. Jag kontrollerade reglerna med nftables och testade anslutningar till olika portar. Jag skapade också testfilen `testfall.csv` och skriptet `test.sh`.
+
+## Det jag fick hjälp med
+Jag fick hjälp att förstå kommandon, skriva testskriptet och tolka resultat från terminalen. Jag fick också hjälp att förklara molnbrandväggens regler.
+
+## Där AI var otydlig eller hade fel
+AI föreslog att jag skulle använda `nc` för att testa en port. Men på jump-servern fanns inte kommandot installerat. Terminalen visade:
+
+```text
+nc: command not found
+```
+
+Jag kontrollerade detta själv och använde i stället `curl` för HTTP och `/dev/tcp` för SSH.
+
+Mitt testskript visade också att port 80 var öppen i test 5, trots att den skulle vara avvisad. Jag behövde därför kontrollera testet vidare.
+
+## Det jag tar med mig
+AI kan hjälpa mig att förstå och komma vidare, men förslagen kan vara fel eller inte fungera i min miljö. Därför testar jag alltid kommandon själv och kontrollerar resultaten i terminalen.

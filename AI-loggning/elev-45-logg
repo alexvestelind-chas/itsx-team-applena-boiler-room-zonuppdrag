@@ -1,3 +1,26 @@
+AI-logg
+
+Tid: Datum 2026-12-01.
+
+Jag använde AI:n för att försöka förbättra säkerheten på min miljö och samtidigt få en bättre förståelse för ämnena det täcker.
+
+Vad vi kom fram till:
+Min databasserver (egen miljö)
+
+D7 (tcp 80/443 utan daddr) är den bredaste regeln, och en angripare kan skicka ut data via den i krypterad form. Bästa lösningen är en intern paketspegel eller proxy i en annan zon. Tills vidare är raden bortkommenterad och öppnas bara vid uppdatering.
+Root kan ändra nft-reglerna. Det går inte att förhindra, men det kan synas: FIM på nftables.conf, auditd på körningar av nft, och loggar som lämnar maskinen löpande via D5.
+httpd på port 80 stängdes. nft droppade redan trafiken (ingen regel tillåter port 80 inåt), men tjänsten var onödig attackyta. Bevis: ss -tulnp före och efter, och rpm och systemctl visade att inget beror på den (mod_http2 är bara en modul).
+Molnbrandväggens F3 (port 80 från internet) behövs inte för en databas så jag tog bort den.
+
+Jag verifierade svaren genom att granska det den ger mig och fråga frågor/googlar när jag hittar något konstigt.
+
+Där AI:n hade fel
+
+Godkände ^port 80 utan att ta upp indenterade rader.
+Påstod att en skanning alltid byter källport.
+
+---------------------------------------------------------------------------
+
 AI användning för Alex Vestelind
 
 Jag använder AI som ett verktyg när jag har frågor om kursmaterialet. 
