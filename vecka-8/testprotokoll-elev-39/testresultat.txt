@@ -1,0 +1,6 @@
+Wed Dec  2 01:33:33 PM UTC 2026
+id,forvantat,faktiskt
+T1,tyst,tyst (3010 ms) 10.40.8.2 443
+T2,oppen,avvisad (17 ms) 10.40.8.81 5432
+T3,tyst,tyst (3008 ms) 10.40.8.81 443
+T4,oppen,oppen (10 ms) 172.20.1.58 6514
